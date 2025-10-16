@@ -11,14 +11,14 @@ This project analyzes Baltimore City homicide statistics from chamspage.blogspot
 ## Research Questions
 
 ### Question 1: District-Level Resource Allocation
-**Which police districts have the worst homicide closure rates and highest concentration of unsolved cases, indicating where investigative resources are most critically needed?**
+**Which police districts have the worst homicide  rates and highest concentration of unsolved cases, indicating where  resources are most critically needed?**
 
 This analysis identifies districts requiring immediate investigative support and quantifies resource gaps.
 
 ### Question 2: Temporal Crime Prevention
-**What are the seasonal and monthly patterns of homicides over multiple years to optimize preventive patrol deployment?**
+**What are the patterns of homicides over multiple years to optimize preventive patrol deployment?**
 
-This analysis enables proactive deployment of patrol resources based on crime patterns.
+This analysis enables proactive deployment of patrol resources based on crime patterns, like summer time being more deadly for teens etc.
 
 ## How to Run
 
